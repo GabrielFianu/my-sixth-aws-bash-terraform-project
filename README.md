@@ -1,0 +1,1 @@
+# my-sixth-aws-bash-terraform-project
